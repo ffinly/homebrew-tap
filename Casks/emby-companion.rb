@@ -1,6 +1,6 @@
 cask "emby-companion" do
-  version "1.15.3"
-  sha256 "4d5a18faadb8eccd40167d14e2fdcd393cc0ba6ff9f057c5ba7f8a712edb1a58"
+  version "1.16.0"
+  sha256 "6a0b08e43b13463be22bacb394c738562499a3fc7d12171fc79119da5060208e"
 
   url "https://github.com/ffinly/emby-companion/releases/download/v#{version}/Emby-Companion-v#{version}.dmg"
   name "Emby Companion"
